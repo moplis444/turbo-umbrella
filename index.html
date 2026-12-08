@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Make AI easier with ready-to-use prompts, simple guides, and practical AI workflows.">
+  <title>AI Made Easy — Get more from AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#"><span class="logo-mark">✳</span> ai<span>madeeasy</span></a>
+    <nav><a href="#prompts">Prompt library</a><a href="#how">How it works</a><a class="nav-cta" href="#prompts">Explore prompts ↗</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="hero-inner">
+        <div class="pill"><span></span> LESS GUESSING. BETTER AI RESULTS.</div>
+        <h1>Make AI work for you.<br><em>Not the other way around.</em></h1>
+        <p class="hero-copy">Stop staring at a blank chat box. Find a prompt, customize it, copy it, and get a better result from your favorite AI tool.</p>
+        <div class="hero-actions"><a class="button primary" href="#prompts">Explore the prompt library <span>↗</span></a><a class="text-link" href="#how">See how it works ↓</a></div>
+        <div class="hero-proof"><div class="avatars"><span>✦</span><span>✧</span><span>✳</span></div><p><strong>Simple prompts.</strong> Useful results. Less wasted time.</p></div>
+      </div>
+      <div class="hero-card">
+        <div class="mock-top"><span></span><span></span><span></span><small>YOUR AI STARTER</small></div>
+        <div class="mock-label">TRY THIS PROMPT</div>
+        <div class="mock-prompt">Act as a <b>[YOUR ROLE]</b>. Help me <b>[YOUR GOAL]</b>. Ask me any questions you need before starting.</div>
+        <div class="mock-bottom"><span>Clear instructions = better answers</span><b>✳</b></div>
+      </div>
+    </section>
+
+    <section class="benefits" id="how">
+      <div><span class="benefit-icon">⌘</span><h3>Start with a template</h3><p>Use proven prompt structures instead of starting from zero.</p></div>
+      <div><span class="benefit-icon">✎</span><h3>Make it yours</h3><p>Replace simple placeholders with your own details and goals.</p></div>
+      <div><span class="benefit-icon">⧉</span><h3>Copy and create</h3><p>Take your prompt to ChatGPT or another AI assistant.</p></div>
+    </section>
+
+    <section class="library" id="prompts">
+      <div class="library-heading">
+        <div><div class="eyebrow">THE PROMPT TOOLBOX</div><h2>What do you want AI to help with?</h2><p>Pick a category and find a prompt you can use right away.</p></div>
+        <div class="count"><strong id="prompt-count">12</strong><span>ready-to-use prompts</span></div>
+      </div>
+      <div class="toolbar">
+        <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search prompts, e.g. email, study, ideas..."></label>
+        <div class="filters" id="filters">
+          <button class="filter active" data-category="All">All prompts</button>
+          <button class="filter" data-category="Writing">Writing</button>
+          <button class="filter" data-category="Business">Business</button>
+          <button class="filter" data-category="Study">Study</button>
+          <button class="filter" data-category="Creative">Creative</button>
+          <button class="filter" data-category="Productivity">Productivity</button>
+        </div>
+      </div>
+      <div class="prompt-grid" id="prompt-grid"></div>
+      <div class="no-results" id="no-results" hidden>No prompts found. Try another search.</div>
+    </section>
+
+    <section class="tip-section">
+      <div class="tip-symbol">✳</div>
+      <div><div class="eyebrow">A QUICK TIP</div><h2>The secret isn't asking more.<br>It's asking <em>better.</em></h2><p>Tell AI the role it should play, the task you need done, the context it should know, and the format you want back.</p></div>
+      <div class="tip-example"><span>THE SIMPLE FORMULA</span><p><b>Role</b> + <b>Task</b> + <b>Context</b> + <b>Format</b></p><small>Give your AI a clear job to do.</small></div>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#"><span class="logo-mark">✳</span> ai<span>madeeasy</span></a><p>Making AI easier, one prompt at a time.</p><small>Independent demo project. Not affiliated with any AI provider.</small></footer>
+  <div class="toast" id="toast" role="status">Prompt copied!</div>
+  <script src="script.js"></script>
+</body>
+</html>
